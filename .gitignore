@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PDF files (dùng PNG/SVG trên web)
+asset/logo/*.pdf
+
+# Node (nếu có sau này)
+node_modules/
+
+# Logs
+*.log

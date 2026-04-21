@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuyển Sinh Đại Học Chính Quy 2026 — 9 Ngành Đào Tạo | DLA</title>
+  <meta name="description" content="Tuyển sinh đại học chính quy 2026 trường DLA. 9 ngành học: kế toán, QTKD, tài chính ngân hàng, luật kinh tế, CNTT, xây dựng, du lịch, marketing, ngoại ngữ. Xét học bạ, thi THPT.">
+  <meta property="og:title" content="Tuyển Sinh Đại Học Chính Quy 2026 — DLA">
+  <meta property="og:description" content="9 ngành đào tạo. Xét học bạ + điểm thi THPT. Học bổng đến 100%. Mã trường DLA.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+    .reveal.revealed{opacity:1;transform:translateY(0)}
+    .admission-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0}
+    .adm-method{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius-md);padding:20px;text-align:center;transition:var(--transition)}
+    .adm-method:hover{background:rgba(11,196,170,.1);border-color:rgba(11,196,170,.3);transform:translateY(-4px)}
+    .adm-method i{font-size:1.8rem;color:var(--teal);margin-bottom:12px;display:block}
+    .adm-method strong{display:block;color:var(--white);font-size:.9rem;margin-bottom:6px}
+    .adm-method span{font-size:.78rem;color:rgba(255,255,255,.5)}
+    .career-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .career-card{background:var(--white);border-radius:var(--radius-md);padding:24px;border-left:4px solid var(--teal);box-shadow:var(--shadow-sm);transition:var(--transition)}
+    .career-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+    .career-card h4{font-size:.95rem;margin-bottom:10px;color:var(--text-dark)}
+    .career-card ul{display:flex;flex-direction:column;gap:6px}
+    .career-card li{font-size:.82rem;color:var(--gray-600);display:flex;align-items:center;gap:6px}
+    .career-card li::before{content:'▸';color:var(--teal);font-size:.8rem;flex-shrink:0}
+    .score-table{width:100%;border-collapse:collapse;background:var(--white);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm)}
+    .score-table th{background:var(--navy-dark);color:var(--white);padding:14px 16px;text-align:left;font-size:.82rem;font-weight:700}
+    .score-table td{padding:12px 16px;font-size:.85rem;border-bottom:1px solid var(--gray-200)}
+    .score-table tr:last-child td{border-bottom:none}
+    .score-table tr:nth-child(even) td{background:var(--gray-100)}
+    @media(max-width:900px){.admission-grid{grid-template-columns:repeat(2,1fr)}.career-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo">
+      <img src="../asset/logo/DLA-LOGO.png" alt="Logo DLA" class="nav-logo-img">
+      <div class="nav-logo-text">
+        <div class="nav-logo-name">ĐH Kinh tế Công nghiệp Long An</div>
+        <div class="nav-logo-sub">Đại học Chính quy 2026</div>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="#nganh-hoc">9 Ngành học</a>
+      <a href="#xet-tuyen">Xét tuyển</a>
+      <a href="#nghe-nghiep">Nghề nghiệp</a>
+      <a href="#hoc-bong">Học bổng</a>
+      <a href="#form">Đăng ký</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#form" class="btn btn-primary nav-cta">
+      <i class="fa-solid fa-paper-plane"></i> Đăng ký xét tuyển
+    </a>
+    <button class="hamburger" id="hamburger-btn"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobile-nav">
+  <a href="#nganh-hoc">9 Ngành học</a>
+  <a href="#xet-tuyen">Xét tuyển 2026</a>
+  <a href="#nghe-nghiep">Cơ hội nghề nghiệp</a>
+  <a href="#hoc-bong">Học bổng</a>
+  <a href="#form">Đăng ký</a>
+  <a href="#faq">FAQ</a>
+  <a href="#form" class="btn btn-primary">Đăng ký xét tuyển ngay</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+  </div>
+  <div class="container hero-content">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge"><i class="fa-solid fa-graduation-cap"></i> Đại học Chính quy 2026 — Mở đăng ký ngay</div>
+        <h1 class="hero-title">Tuyển Sinh Đại Học 2026<br><em>Chọn đúng ngành —</em><br><span>vững chắc tương lai</span></h1>
+        <p class="hero-sub">9 ngành đào tạo đại học chính quy tại DLA — xét theo <strong style="color:#fff">học bạ, điểm thi THPT, đánh giá năng lực</strong>. Không cần thi đầu vào, học bổng đến 100% học phí, 90%+ có việc làm ngay sau tốt nghiệp.</p>
+        <div class="hero-cta-group">
+          <a href="#nganh-hoc" class="btn btn-primary btn-lg"><i class="fa-solid fa-search"></i> Xem 9 ngành đào tạo</a>
+          <a href="#form" class="btn btn-outline-white btn-lg"><i class="fa-solid fa-paper-plane"></i> Đăng ký xét tuyển ngay</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat-item"><div class="hero-stat-num">9</div><div class="hero-stat-label">Ngành đào tạo</div></div>
+          <div class="hero-stat-item"><div class="hero-stat-num">4</div><div class="hero-stat-label">Phương thức xét tuyển</div></div>
+          <div class="hero-stat-item"><div class="hero-stat-num" data-count="90" data-suffix="%">90%</div><div class="hero-stat-label">Có việc làm sau TN</div></div>
+          <div class="hero-stat-item"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Học bổng tối đa</div></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-title"><i class="fa-solid fa-headset"></i> Tư vấn ngành học miễn phí</div>
+        <div class="hero-contact-item">
+          <div class="hero-contact-icon red"><i class="fa-solid fa-phone"></i></div>
+          <div><div class="hero-contact-label">Hotline tuyển sinh</div><div class="hero-contact-value">0917 241 544</div></div>
+        </div>
+        <div class="hero-contact-item">
+          <div class="hero-contact-icon gold"><i class="fa-solid fa-award"></i></div>
+          <div><div class="hero-contact-label">Mã trường</div><div class="hero-contact-value">DLA — Mã xét tuyển chính thức</div></div>
+        </div>
+        <div class="hero-contact-item">
+          <div class="hero-contact-icon teal"><i class="fa-solid fa-calendar"></i></div>
+          <div><div class="hero-contact-label">Tuyển sinh</div><div class="hero-contact-value">Nhiều đợt xét tuyển 2026</div></div>
+        </div>
+        <div class="hero-contact-item">
+          <div class="hero-contact-icon teal"><i class="fa-solid fa-file-check"></i></div>
+          <div><div class="hero-contact-label">Phương thức</div><div class="hero-contact-value">Học bạ · THPT QG · ĐGNL · Thẳng</div></div>
+        </div>
+        <a href="#form" class="btn btn-primary hero-card-cta"><i class="fa-solid fa-paper-plane"></i> Gửi hồ sơ xét tuyển</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Xem 9 ngành</span><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+
+<!-- SOCIAL PROOF TICKER -->
+<div class="social-proof">
+  <div class="social-proof-inner">
+    <div class="social-proof-item"><i class="fa-solid fa-check-circle"></i> Kiểm định chất lượng quốc gia</div>
+    <div class="social-proof-item"><i class="fa-solid fa-star"></i> 9 ngành đại học chính quy — Mã DLA</div>
+    <div class="social-proof-item"><i class="fa-solid fa-briefcase"></i> 90%+ có việc làm sau tốt nghiệp</div>
+    <div class="social-proof-item"><i class="fa-solid fa-gift"></i> Học bổng tân sinh viên đến 100%</div>
+    <div class="social-proof-item"><i class="fa-solid fa-users"></i> Xét học bạ — Không cần thi đầu vào</div>
+    <div class="social-proof-item"><i class="fa-solid fa-building"></i> 200+ doanh nghiệp đối tác tuyển dụng</div>
+    <div class="social-proof-item"><i class="fa-solid fa-check-circle"></i> Kiểm định chất lượng quốc gia</div>
+    <div class="social-proof-item"><i class="fa-solid fa-star"></i> 9 ngành đại học chính quy — Mã DLA</div>
+    <div class="social-proof-item"><i class="fa-solid fa-briefcase"></i> 90%+ có việc làm sau tốt nghiệp</div>
+    <div class="social-proof-item"><i class="fa-solid fa-gift"></i> Học bổng tân sinh viên đến 100%</div>
+    <div class="social-proof-item"><i class="fa-solid fa-users"></i> Xét học bạ — Không cần thi đầu vào</div>
+    <div class="social-proof-item"><i class="fa-solid fa-building"></i> 200+ doanh nghiệp đối tác tuyển dụng</div>
+  </div>
+</div>
+
+<!-- QUICK INFO -->
+<section id="quick-info">
+  <div class="container">
+    <div class="quick-info-inner">
+      <div class="qi-item"><div class="qi-icon red"><i class="fa-solid fa-graduation-cap"></i></div><div class="qi-num">9</div><div class="qi-label">Ngành đào tạo chính quy</div></div>
+      <div class="qi-item"><div class="qi-icon teal"><i class="fa-solid fa-route"></i></div><div class="qi-num">4</div><div class="qi-label">Phương thức xét tuyển</div></div>
+      <div class="qi-item"><div class="qi-icon gold"><i class="fa-solid fa-clock"></i></div><div class="qi-num">4</div><div class="qi-label">Năm đào tạo</div></div>
+      <div class="qi-item"><div class="qi-icon navy"><i class="fa-solid fa-briefcase"></i></div><div class="qi-num" data-count="90" data-suffix="%">90%</div><div class="qi-label">Có việc làm sau TN</div></div>
+      <div class="qi-item"><div class="qi-icon red"><i class="fa-solid fa-phone"></i></div><div class="qi-num" style="font-size:1.1rem">0917 241 544</div><div class="qi-label">Hotline tuyển sinh</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 NGÀNH HỌC -->
+<section id="nganh-hoc" class="section-pad" style="background:var(--off-white)">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:56px">
+      <div class="section-label">9 Ngành đào tạo</div>
+      <h2>Chọn ngành <span class="highlight-red">đúng với bạn</span></h2>
+      <p style="color:var(--gray-600);max-width:580px;margin:12px auto 0">Mỗi ngành là một lộ trình sự nghiệp riêng. Cùng tìm hiểu để chọn đúng từ đầu — tiết kiệm 4 năm học và 10 năm sự nghiệp.</p>
+    </div>
+    <div class="majors-grid">
+      <div class="major-card reveal">
+        <div class="major-card-icon">💼</div>
+        <div class="major-card-code">Mã ngành 7340101</div>
+        <div class="major-card-name">Quản trị Kinh doanh</div>
+        <div class="major-card-desc">Đào tạo nhà quản lý tương lai — từ tư duy chiến lược, điều hành doanh nghiệp đến kỹ năng ra quyết định trong môi trường cạnh tranh. Chương trình <strong>Song ngành &amp; CLC</strong> có sẵn.</div>
+        <div class="major-card-tags"><span class="tag tag-teal">A00 · A01 · D01</span><span class="tag tag-gold">Song ngành</span><span class="tag tag-red">CLC</span></div>
+        <div style="font-size:.78rem;color:var(--gray-600);margin-bottom:14px"><i class="fa-solid fa-briefcase" style="color:var(--teal)"></i> &nbsp;Giám đốc · Quản lý · Chủ doanh nghiệp · Business Analyst</div>
+        <div class="major-card-footer"><a href="#form" class="btn btn-primary btn-sm">Đăng ký ngay</a><a href="#form" class="btn btn-outline-red btn-sm">Tư vấn ngành</a></div>
+      </div>
+
+      <div class="major-card reveal">
+        <div class="major-card-icon">🏦</div>
+        <div class="major-card-code">Mã ngành 7340201</div>
+        <div class="major-card-name">Tài chính – Ngân hàng</div>
+        <div class="major-card-desc">Nắm giữ huyết mạch kinh tế — phân tích tài chính, quản trị ngân hàng số, đầu tư chứng khoán. Ngành <strong>thu nhập hàng đầu</strong> thị trường lao động Việt Nam.</div>
+        <div class="major-card-tags"><span class="tag tag-teal">A00 · A01 · D01</span><span class="tag tag-gold">Thu nhập cao</span></div>
+        <div style="font-size:.78rem;color:var(--gray-600);margin-bottom:14px"><i class="fa-solid fa-briefcase" style="color:var(--teal)"></i> &nbsp;Chuyên viên tài chính · Ngân hàng · Chứng khoán · Đầu tư</div>
+        <div class="major-card-footer"><a href="#form" class="btn btn-primary btn-sm">Đăng ký ngay</a><a href="#form" class="btn btn-outline-red btn-sm">Tư vấn ngành</a></div>
+      </div>
+
+      <div class="major-card reveal">
+        <div class="major-card-icon">📊</div>
+        <div class="major-card-code">Mã ngành 7340301</div>
+        <div class="major-card-name">Kế toán</div>
+        <div class="major-card-desc">Ngôn ngữ số của mọi doanh nghiệp — kế toán doanh nghiệp, kiểm toán độc lập, lập báo cáo tài chính theo chuẩn IFRS. Nhu cầu tuyển dụng <strong>không bao giờ hết.</strong></div>
+        <div class="major-card-tags"><span class="tag tag-teal">A00 · A01 · D01</span><span class="tag tag-gold">Nhu cầu cao</span></div>
+        <div style="font-size:.78rem;color:var(--gray-600);margin-bottom:14px"><i class="fa-solid fa-briefcase" style="color:var(--teal)"></i> &nbsp;Kế toán trưởng · Kiểm toán viên · Thuế · Kế toán nội bộ</div>
+        <div class="major-card-footer"><a href="#form" class="btn btn-primary btn-sm">Đăng ký ngay</a><a href="#form" class="btn btn-outline-red btn-sm">Tư vấn ngành</a></div>
+      </div>
+
+      <div class="major-card reveal">
+        <div class="major-card-icon">📣</div>
+        <div class="major-card-code">Mã ngành 7340115</div>
+        <div class="major-card-name">Marketing</div>
+        <div class="major-card-desc">Xây thương hiệu, chinh phục thị trường — Digital Marketing, Content, SEO, quảng cáo trực tuyến, trải nghiệm khách hàng trong kỷ nguyên AI và dữ liệu lớn.</div>
+        <div class="major-card-tags"><span class="tag tag-teal">A00 · A01 · D01</span><span class="tag tag-red">Digital · AI</span></div>
+        <div style="font-size:.78rem;color:var(--gray-600);margin-bottom:14px"><i class="fa-solid fa-briefcase" style="color:var(--teal)"></i> &nbsp;Marketing Manager · Brand Manager · Digital Marketing · Ads</div>
+        <div class="major-card-footer"><a href="#form" class="btn btn-primary btn-sm">Đăng ký ngay</a><a href="#form" class="btn btn-outline-red btn-sm">Tư vấn ngành</a></div>
+      </div>
+
+      <div class="major-card reveal">
+        <div class="major-card-icon">🌐</div>
+        <div class="major-card-code">Mã ngành 7220201</div>
+        <div class="major-card-name">Ngôn ngữ Anh</div>
+        <div class="major-card-desc">Nói tiếng toàn cầu — Business English, biên phiên dịch, truyền thông đối ngoại, hợp tác quốc tế. Mở cánh cửa sự nghiệp không biên giới cho người giỏi ngoại ngữ.</div>
+        <div class="major-card-tags"><span class="tag tag-teal">D01 · D14 · D15</span><span class="tag tag-navy">Quốc tế</span></div>
+        <div style="font-size:.78rem;color:var(--gray-600);margin-bottom:14px"><i class="fa-solid fa-briefcase" style="color:var(--teal)"></i> &nbsp;Phiên dịch · Đối ngoại · HR quốc tế · Xuất nhập khẩu</div>
+        <div class="major-card-footer"><a href="#form" class="btn btn-primary btn-sm">Đăng ký ngay</a><a href="#form" class="btn btn-outline-red btn-sm">Tư vấn ngành</a></div>
+      </div>
+
+      <div class="major-card reveal">
+        <div class="major-card-icon">⚖️</div>
+        <div class="major-card-code">Mã ngành 7380107</div>
+        <div class="major-card-name">Luật Kinh tế</div>
+        <div class="major-card-desc">Bảo vệ quyền lợi, chèo lái pháp lý doanh nghiệp — tư vấn pháp luật, hợp đồng kinh tế, tranh tụng thương mại. Ngành <strong>sốt nhân lực</strong> trong thời kỳ hội nhập sâu.</div>
+        <div class="major-card-tags"><span class="tag tag-teal">C00 · D01 · D14</span><span class="tag tag-gold">Sốt nhân lực</span></div>
+        <div style="font-size:.78rem;color:var(--gray-600);margin-bottom:14px"><i class="fa-solid fa-briefcase" style="color:var(--teal)"></i> &nbsp;Pháp chế doanh nghiệp · Luật sư · Tư vấn pháp luật · Hành chính</div>
+        <div class="major-card-footer"><a href="#form" class="btn btn-primary btn-sm">Đăng ký ngay</a><a href="#form" class="btn btn-outline-red btn-sm">Tư vấn ngành</a></div>
+      </div>
+
+      <div class="major-card reveal">
+        <div class="major-card-icon">✈️</div>
+        <div class="major-card-code">Mã ngành 7810103</div>
+        <div class="major-card-name">Quản trị Du lịch &amp; Lữ hành</div>
+        <div class="major-card-desc">Kinh doanh trải nghiệm — điều hành tour, quản lý resort &amp; khách sạn, marketing du lịch. Ngành hồi phục mạnh mẽ, <strong>tiềm năng tăng trưởng</strong> dài hạn.</div>
+        <div class="major-card-tags"><span class="tag tag-teal">D01 · D14 · C00</span><span class="tag tag-red">Tiềm năng</span></div>
+        <div style="font-size:.78rem;color:var(--gray-600);margin-bottom:14px"><i class="fa-solid fa-briefcase" style="color:var(--teal)"></i> &nbsp;Điều hành tour · Quản lý resort · Event · Travel Marketing</div>
+        <div class="major-card-footer"><a href="#form" class="btn btn-primary btn-sm">Đăng ký ngay</a><a href="#form" class="btn btn-outline-red btn-sm">Tư vấn ngành</a></div>
+      </div>
+
+      <div class="major-card reveal">
+        <div class="major-card-icon">💻</div>
+        <div class="major-card-code">Mã ngành 7480201</div>
+        <div class="major-card-name">Công nghệ Thông tin</div>
+        <div class="major-card-desc">Code ra tiền — lập trình ứng dụng, AI &amp; Machine Learning, phát triển phần mềm, an toàn thông tin. Ngành có mức lương <strong>hấp dẫn nhất thị trường</strong>, tăng trưởng liên tục.</div>
+        <div class="major-card-tags"><span class="tag tag-teal">A00 · A01</span><span class="tag tag-gold">Lương cao</span><span class="tag tag-red">AI</span></div>
+        <div style="font-size:.78rem;color:var(--gray-600);margin-bottom:14px"><i class="fa-solid fa-briefcase" style="color:var(--teal)"></i> &nbsp;Lập trình viên · AI Engineer · Data Analyst · DevOps · IT Manager</div>
+        <div class="major-card-footer"><a href="#form" class="btn btn-primary btn-sm">Đăng ký ngay</a><a href="#form" class="btn btn-outline-red btn-sm">Tư vấn ngành</a></div>
+      </div>
+
+      <div class="major-card reveal">
+        <div class="major-card-icon">🏗️</div>
+        <div class="major-card-code">Mã ngành 7510103</div>
+        <div class="major-card-name">Công nghệ Kỹ thuật Xây dựng</div>
+        <div class="major-card-desc">Xây dựng đất nước — thiết kế kết cấu, giám sát thi công, ứng dụng BIM, quản lý dự án công trình. Nhu cầu nhân lực xây dựng luôn dồi dào cùng hạ tầng phát triển.</div>
+        <div class="major-card-tags"><span class="tag tag-teal">A00 · A01</span><span class="tag tag-navy">BIM · AutoCAD</span></div>
+        <div style="font-size:.78rem;color:var(--gray-600);margin-bottom:14px"><i class="fa-solid fa-briefcase" style="color:var(--teal)"></i> &nbsp;Kỹ sư xây dựng · Giám sát công trình · Project Manager · BIM</div>
+        <div class="major-card-footer"><a href="#form" class="btn btn-primary btn-sm">Đăng ký ngay</a><a href="#form" class="btn btn-outline-red btn-sm">Tư vấn ngành</a></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px">
+      <a href="#form" class="btn btn-primary btn-lg"><i class="fa-solid fa-paper-plane"></i> Chưa chọn được ngành? Để tư vấn viên giúp bạn</a>
+    </div>
+  </div>
+</section>
+
+<!-- XÉT TUYỂN -->
+<section id="xet-tuyen" class="section-pad" style="background:var(--navy-mid)">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px">
+      <div class="section-label gold">Phương thức xét tuyển 2026</div>
+      <h2 style="color:var(--white)">4 cách để vào <span style="color:var(--red)">DLA</span> —<br>chọn cách phù hợp nhất với bạn</h2>
+    </div>
+    <div class="admission-grid reveal">
+      <div class="adm-method">
+        <i class="fa-solid fa-file-lines"></i>
+        <strong>Xét học bạ THPT</strong>
+        <span>Điểm trung bình 3 môn tổ hợp theo học bạ lớp 10, 11, 12 — không cần thi thêm</span>
+      </div>
+      <div class="adm-method">
+        <i class="fa-solid fa-clipboard-list"></i>
+        <strong>Điểm thi THPT QG</strong>
+        <span>Xét theo kết quả kỳ thi THPT Quốc gia. Tổ hợp môn theo từng ngành</span>
+      </div>
+      <div class="adm-method">
+        <i class="fa-solid fa-pen-clip"></i>
+        <strong>Đánh giá năng lực ĐHQG</strong>
+        <span>Xét điểm bài thi đánh giá năng lực của ĐHQG TP.HCM</span>
+      </div>
+      <div class="adm-method">
+        <i class="fa-solid fa-award"></i>
+        <strong>Xét tuyển thẳng</strong>
+        <span>HS giỏi quốc gia, giải tỉnh các môn văn hóa, hoặc theo quy định riêng</span>
+      </div>
+    </div>
+
+    <div style="background:rgba(255,255,255,.06);border-radius:var(--radius-lg);padding:36px;margin-top:16px" class="reveal">
+      <h3 style="color:var(--white);margin-bottom:24px;font-size:1.1rem"><i class="fa-solid fa-table" style="color:var(--gold)"></i> &nbsp;Tổ hợp xét tuyển theo ngành</h3>
+      <div style="overflow-x:auto">
+        <table class="score-table">
+          <thead><tr><th>Ngành</th><th>Mã ngành</th><th>Tổ hợp xét tuyển</th><th>Ghi chú</th></tr></thead>
+          <tbody>
+            <tr><td>Quản trị Kinh doanh</td><td>7340101</td><td>A00, A01, D01</td><td>Song ngành &amp; CLC có sẵn</td></tr>
+            <tr><td>Tài chính – Ngân hàng</td><td>7340201</td><td>A00, A01, D01</td><td>—</td></tr>
+            <tr><td>Kế toán</td><td>7340301</td><td>A00, A01, D01</td><td>—</td></tr>
+            <tr><td>Marketing</td><td>7340115</td><td>A00, A01, D01</td><td>—</td></tr>
+            <tr><td>Ngôn ngữ Anh</td><td>7220201</td><td>D01, D14, D15</td><td>Ưu tiên thí sinh giỏi Anh văn</td></tr>
+            <tr><td>Luật Kinh tế</td><td>7380107</td><td>C00, D01, D14</td><td>—</td></tr>
+            <tr><td>Quản trị Du lịch &amp; Lữ hành</td><td>7810103</td><td>D01, D14, C00</td><td>—</td></tr>
+            <tr><td>Công nghệ Thông tin</td><td>7480201</td><td>A00, A01</td><td>Yêu cầu tư duy logic tốt</td></tr>
+            <tr><td>Công nghệ Kỹ thuật Xây dựng</td><td>7510103</td><td>A00, A01</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px">
+      <a href="#form" class="btn btn-primary btn-lg"><i class="fa-solid fa-paper-plane"></i> Đăng ký xét tuyển ngay</a>
+    </div>
+  </div>
+</section>
+
+<!-- CƠ HỘI NGHỀ NGHIỆP -->
+<section id="nghe-nghiep" class="section-pad" style="background:var(--off-white)">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px">
+      <div class="section-label">Cơ hội nghề nghiệp</div>
+      <h2>Tốt nghiệp DLA —<br><span class="highlight-red">làm được việc ngay</span></h2>
+      <p style="color:var(--gray-600);max-width:560px;margin:12px auto 0">DLA đào tạo gắn với thực tiễn doanh nghiệp. Sinh viên tốt nghiệp được doanh nghiệp đối tác đón nhận ngay từ ngày ra trường.</p>
+    </div>
+    <div class="career-grid">
+      <div class="career-card reveal"><h4>💼 Kinh tế – Quản trị</h4><ul><li>Giám đốc / Trưởng phòng kinh doanh</li><li>Business Analyst</li><li>Marketing Manager</li><li>Product Manager</li><li>Nhà sáng lập startup</li></ul></div>
+      <div class="career-card reveal"><h4>🏦 Tài chính – Ngân hàng</h4><ul><li>Chuyên viên phân tích tài chính</li><li>Kiểm toán viên / CPA</li><li>Kế toán trưởng doanh nghiệp</li><li>Chuyên viên ngân hàng</li><li>Đầu tư chứng khoán</li></ul></div>
+      <div class="career-card reveal"><h4>⚖️ Pháp lý – Hành chính</h4><ul><li>Pháp chế doanh nghiệp</li><li>Tư vấn pháp luật</li><li>Luật sư thương mại</li><li>Chuyên viên hành chính</li><li>Quản lý hợp đồng</li></ul></div>
+      <div class="career-card reveal"><h4>💻 Công nghệ</h4><ul><li>Lập trình viên Web / Mobile</li><li>AI / Data Analyst</li><li>DevOps / Cloud Engineer</li><li>IT Manager</li><li>Security Analyst</li></ul></div>
+      <div class="career-card reveal"><h4>🏗️ Xây dựng – Hạ tầng</h4><ul><li>Kỹ sư thiết kế kết cấu</li><li>Giám sát thi công</li><li>Project Manager công trình</li><li>BIM Coordinator</li><li>Tư vấn đấu thầu</li></ul></div>
+      <div class="career-card reveal"><h4>🌐 Du lịch – Ngoại ngữ</h4><ul><li>Điều hành tour quốc tế</li><li>Quản lý resort / khách sạn</li><li>Biên phiên dịch</li><li>Chuyên viên xuất nhập khẩu</li><li>Event Manager</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- HỌC BỔNG -->
+<section id="hoc-bong" class="section-pad" style="background:var(--navy-dark)">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px">
+      <div class="section-label gold">Học bổng &amp; Ưu đãi</div>
+      <h2 style="color:var(--white)">DLA đầu tư cho <span style="color:var(--gold)">sinh viên tài năng</span></h2>
+    </div>
+    <div class="support-grid">
+      <div class="support-card featured reveal">
+        <div class="support-icon red"><i class="fa-solid fa-trophy"></i></div>
+        <h4>Học bổng tuyển sinh 100%</h4>
+        <p>Dành cho thí sinh xuất sắc, học sinh giỏi cấp quốc gia/tỉnh, hoặc đạt điểm cao trong kỳ xét tuyển. Miễn toàn bộ học phí năm đầu.</p>
+      </div>
+      <div class="support-card featured2 reveal">
+        <div class="support-icon teal"><i class="fa-solid fa-star"></i></div>
+        <h4>Học bổng kết quả học tập</h4>
+        <p>Học bổng từ 10%–50% dành cho SV đạt GPA cao trong từng học kỳ. Duy trì thành tích → tiếp tục nhận học bổng toàn khóa.</p>
+      </div>
+      <div class="support-card featured3 reveal">
+        <div class="support-icon gold"><i class="fa-solid fa-handshake-angle"></i></div>
+        <h4>Hỗ trợ hoàn cảnh khó khăn</h4>
+        <p>Miễn giảm học phí cho SV diện chính sách, hộ nghèo, cận nghèo, vùng sâu vùng xa. DLA đảm bảo không bạn nào bỏ học vì thiếu tiền.</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px">
+      <a href="#form" class="btn btn-primary btn-lg"><i class="fa-solid fa-gift"></i> Hỏi về học bổng ngay</a>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="form" class="section-pad" style="background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy-mid) 60%,#0a1e35 100%);position:relative;overflow:hidden">
+  <div class="hero-grid" style="position:absolute;inset:0;opacity:.4;pointer-events:none"></div>
+  <div class="container form-inner" style="position:relative;z-index:2">
+    <div class="form-left">
+      <div class="section-label">Đăng ký xét tuyển</div>
+      <h2 style="color:var(--white)">Gửi hồ sơ —<br><span style="color:var(--gold)">nhận kết quả sớm nhất</span></h2>
+      <p>Điền thông tin để tư vấn viên DLA liên hệ hướng dẫn bạn hoàn thiện hồ sơ xét tuyển. Miễn phí, nhanh, không ràng buộc.</p>
+      <div class="form-reasons">
+        <div class="form-reason"><div class="form-reason-icon"><i class="fa-solid fa-check-double"></i></div><div><strong>Xét tuyển đơn giản</strong><span>Không thi đầu vào — chỉ cần học bạ hoặc điểm thi THPT</span></div></div>
+        <div class="form-reason"><div class="form-reason-icon"><i class="fa-solid fa-clock"></i></div><div><strong>Kết quả nhanh</strong><span>Thông báo kết quả xét tuyển trong 3–5 ngày làm việc</span></div></div>
+        <div class="form-reason"><div class="form-reason-icon"><i class="fa-solid fa-gift"></i></div><div><strong>Nhận tư vấn học bổng</strong><span>Kiểm tra ngay xem bạn đủ điều kiện học bổng nào</span></div></div>
+        <div class="form-reason"><div class="form-reason-icon"><i class="fa-solid fa-headset"></i></div><div><strong>Hỗ trợ hoàn thiện hồ sơ</strong><span>Tư vấn viên hướng dẫn từng bước, không tự làm một mình</span></div></div>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>Đăng ký xét tuyển Đại học Chính quy 2026</h3>
+      <p>Tư vấn viên sẽ liên hệ bạn trong vòng 24 giờ</p>
+      <form id="lead-form" novalidate>
+        <div class="form-grid">
+          <div class="form-group"><label for="f-name">Họ và tên *</label><input type="text" id="f-name" placeholder="Nguyễn Văn A" required></div>
+          <div class="form-group"><label for="f-phone">Số điện thoại *</label><input type="tel" id="f-phone" placeholder="0912 345 678" required></div>
+          <div class="form-group"><label for="f-email">Email</label><input type="email" id="f-email" placeholder="email@example.com"></div>
+          <div class="form-group"><label for="f-class">Năm tốt nghiệp THPT *</label><select id="f-class" required><option value="">Chọn năm</option><option>2026 (Lớp 12)</option><option>2025</option><option>2024</option><option>Trước 2024</option></select></div>
+          <div class="form-group full"><label for="f-major">Ngành muốn đăng ký *</label><select id="f-major" required><option value="">Chọn ngành</option><option>Quản trị Kinh doanh (7340101)</option><option>Tài chính – Ngân hàng (7340201)</option><option>Kế toán (7340301)</option><option>Marketing (7340115)</option><option>Ngôn ngữ Anh (7220201)</option><option>Luật Kinh tế (7380107)</option><option>Quản trị Du lịch & Lữ hành (7810103)</option><option>Công nghệ Thông tin (7480201)</option><option>Công nghệ Kỹ thuật Xây dựng (7510103)</option><option>Chưa xác định — cần tư vấn</option></select></div>
+          <div class="form-group"><label for="f-method">Phương thức xét tuyển</label><select id="f-method"><option>Xét học bạ THPT</option><option>Điểm thi THPT Quốc gia</option><option>Đánh giá năng lực ĐHQG</option><option>Xét tuyển thẳng</option></select></div>
+          <div class="form-group"><label for="f-city">Tỉnh / Thành phố *</label><select id="f-city" required><option value="">Chọn tỉnh/thành</option><option>TP. Hồ Chí Minh</option><option>Long An</option><option>Tây Ninh</option><option>Bình Dương</option><option>Đồng Nai</option><option>Tiền Giang</option><option>Khác</option></select></div>
+          <div class="form-group full"><label for="f-note">Câu hỏi thêm</label><textarea id="f-note" placeholder="Ví dụ: Điểm học bạ của tôi khoảng 7.5/môn, tôi có đủ điều kiện xét tuyển ngành Kế toán không?"></textarea></div>
+        </div>
+        <div class="form-submit"><button type="submit" class="btn btn-primary btn-lg"><i class="fa-solid fa-paper-plane"></i> Gửi hồ sơ xét tuyển</button></div>
+        <p class="form-note"><i class="fa-solid fa-shield-halved"></i> Thông tin bảo mật. Tư vấn viên liên hệ trong 24 giờ.</p>
+        <div class="form-alt-ctas">
+          <a href="https://zalo.me/0917241544" target="_blank" class="btn btn-zalo btn-sm"><i class="fa-solid fa-comment"></i> Chat Zalo</a>
+          <a href="tel:0917241544" class="btn btn-outline-red btn-sm"><i class="fa-solid fa-phone"></i> 0917 241 544</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section-pad" style="background:var(--off-white)">
+  <div class="container faq-inner">
+    <div class="faq-left">
+      <div class="section-label">FAQ</div>
+      <h2>Câu hỏi của học sinh &amp; phụ huynh</h2>
+      <p>Không tìm thấy câu trả lời? Gọi ngay hotline — tư vấn viên DLA hỗ trợ 24/7.</p>
+      <a href="tel:0917241544" class="btn btn-primary" style="margin-top:24px"><i class="fa-solid fa-phone"></i> 0917 241 544</a>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open"><div class="faq-question">Điểm chuẩn xét học bạ của DLA là bao nhiêu?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">Điểm chuẩn xét học bạ tại DLA phụ thuộc vào ngành và năm tuyển sinh. Nhìn chung, điểm trung bình 3 môn tổ hợp từ <strong>18–21 điểm</strong> (tương đương 6.0–7.0/môn) thường đủ điều kiện. Liên hệ tư vấn viên để biết điểm chuẩn cụ thể ngành bạn quan tâm.</div></div>
+      <div class="faq-item"><div class="faq-question">Xét học bạ cần nộp tài liệu gì?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">Hồ sơ xét học bạ gồm: <strong>Học bạ THPT</strong> (bản sao công chứng), <strong>Bằng tốt nghiệp THPT</strong> (hoặc giấy chứng nhận tốt nghiệp), CCCD bản sao, ảnh thẻ 3×4 (4 ảnh) và phiếu đăng ký xét tuyển. Tư vấn viên sẽ hướng dẫn chi tiết sau khi bạn đăng ký.</div></div>
+      <div class="faq-item"><div class="faq-question">Trường DLA có ký túc xá không?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">DLA có hệ thống nhà trọ sinh viên xung quanh khuôn viên trường và văn phòng TP.HCM với giá hỗ trợ. Tư vấn sinh viên sẽ hỗ trợ tìm kiếm chỗ ở phù hợp khi bạn nhập học.</div></div>
+      <div class="faq-item"><div class="faq-question">Học phí tại DLA khoảng bao nhiêu?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">Học phí DLA được tính theo tín chỉ, <strong>hợp lý với mặt bằng chung</strong>. Có thể đóng theo học kỳ, chia nhỏ. Nhiều chính sách học bổng và hỗ trợ tài chính. Liên hệ hotline <strong>0917 241 544</strong> để có bảng học phí chi tiết theo ngành.</div></div>
+      <div class="faq-item"><div class="faq-question">Sau khi nộp hồ sơ, bao lâu có kết quả?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">DLA thông báo kết quả xét tuyển trong vòng <strong>3–5 ngày làm việc</strong> qua điện thoại và email. Với hồ sơ đầy đủ và hợp lệ, có thể nhận kết quả nhanh hơn. Tư vấn viên sẽ theo dõi và thông báo cho bạn ngay khi có kết quả.</div></div>
+      <div class="faq-item"><div class="faq-question">Tôi ở tỉnh xa, có thể nộp hồ sơ online không?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">Hoàn toàn có thể! DLA nhận hồ sơ xét tuyển <strong>trực tuyến qua cổng tuyển sinh</strong> hoặc gửi bưu điện. Bạn không cần đến trực tiếp để nộp hồ sơ ban đầu. Chỉ cần đến xác nhận nhập học sau khi có kết quả trúng tuyển.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px">
+          <img src="../asset/logo/DLA-LOGO.png" alt="Logo DLA" style="height:44px;width:auto">
+          <div><div class="footer-brand-name">ĐH Kinh tế Công nghiệp Long An</div><div class="footer-brand-sub">Đại học Chính quy 2026 · Mã DLA</div></div>
+        </div>
+        <p class="footer-brand-desc" style="margin-top:16px">Trường ĐH Kinh tế Công nghiệp Long An (DLA) — 9 ngành đại học chính quy, kiểm định chất lượng quốc gia. Hơn 19 năm đào tạo, 15.000+ sinh viên tốt nghiệp.</p>
+        <div class="footer-contact">
+          <a href="tel:0917241544"><i class="fa-solid fa-phone"></i> 0917 241 544</a>
+          <a href="mailto:tuyensinh@daihoclongan.edu.vn"><i class="fa-solid fa-envelope"></i> tuyensinh@daihoclongan.edu.vn</a>
+          <a href="#"><i class="fa-solid fa-location-dot"></i> 938 QL1, Khánh Hậu, Tây Ninh</a>
+          <a href="#"><i class="fa-solid fa-building"></i> 13 đường số 8, Tân Thuận, TP. HCM</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>9 Ngành học</h5><ul>
+        <li><a href="#nganh-hoc">Quản trị Kinh doanh</a></li>
+        <li><a href="#nganh-hoc">Tài chính – Ngân hàng</a></li>
+        <li><a href="#nganh-hoc">Kế toán</a></li>
+        <li><a href="#nganh-hoc">Marketing</a></li>
+        <li><a href="#nganh-hoc">Ngôn ngữ Anh</a></li>
+        <li><a href="#nganh-hoc">Luật Kinh tế</a></li>
+        <li><a href="#nganh-hoc">Du lịch &amp; Lữ hành</a></li>
+        <li><a href="#nganh-hoc">CNTT</a></li>
+        <li><a href="#nganh-hoc">Kỹ thuật Xây dựng</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Hệ đào tạo khác</h5><ul>
+        <li><a href="../sau-dai-hoc/">Sau ĐH / Thạc sĩ</a></li>
+        <li><a href="../dao-tao-tu-xa/">Đào tạo Từ xa</a></li>
+        <li><a href="../vua-lam-vua-hoc/">Vừa làm vừa học</a></li>
+        <li><a href="../van-bang-2/">Văn bằng 2</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Liên kết</h5><ul>
+        <li><a href="https://daihoclongan.edu.vn" target="_blank">Website chính thức</a></li>
+        <li><a href="https://tuyensinh.daihoclongan.edu.vn" target="_blank">Cổng tuyển sinh</a></li>
+        <li><a href="https://www.facebook.com/daihockinhtecongnghieplongan" target="_blank">Facebook DLA</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Trường ĐH Kinh tế Công nghiệp Long An — Mã DLA</span>
+      <a href="https://tuyensinh.daihoclongan.edu.vn">tuyensinh.daihoclongan.edu.vn</a>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CTA -->
+<div id="float-cta">
+  <a href="https://zalo.me/0917241544" class="float-btn float-btn-zalo" target="_blank"><i class="fa-solid fa-comment-dots"></i> Chat Zalo</a>
+  <a href="#form" class="float-btn float-btn-main"><i class="fa-solid fa-paper-plane"></i> Đăng ký xét tuyển</a>
+</div>
+
+<!-- SIDE NAV -->
+<nav id="side-nav">
+  <div class="side-dot-wrap" data-section="hero"><div class="side-dot-label">Hero</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="nganh-hoc"><div class="side-dot-label">9 Ngành học</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="xet-tuyen"><div class="side-dot-label">Xét tuyển</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="nghe-nghiep"><div class="side-dot-label">Nghề nghiệp</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="hoc-bong"><div class="side-dot-label">Học bổng</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="form"><div class="side-dot-label">Đăng ký</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="faq"><div class="side-dot-label">FAQ</div><div class="side-dot"></div></div>
+</nav>
+<script src="../js/main.js"></script>
+</body>
+</html>

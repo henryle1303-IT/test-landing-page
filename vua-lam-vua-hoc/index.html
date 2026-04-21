@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vừa Làm Vừa Học 2026 — Giữ Thu Nhập, Thêm Bằng ĐH | DLA</title>
+  <meta name="description" content="Đại học VLVH và liên thông CĐ lên ĐH tại DLA 2026. Học thứ 7 & chủ nhật, không bỏ việc, không mất thu nhập.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+    .reveal.revealed{opacity:1;transform:translateY(0)}
+    .check-list{display:flex;flex-direction:column;gap:12px}
+    .check-item{display:flex;gap:12px;align-items:flex-start;padding:14px;background:rgba(11,196,170,.06);border:1px solid rgba(11,196,170,.15);border-radius:var(--radius-sm)}
+    .check-item strong{display:block;color:var(--white);font-size:.88rem;margin-bottom:2px}
+    .check-item span{font-size:.8rem;color:rgba(255,255,255,.5)}
+    .prog-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+    .prog-card{background:var(--white);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md)}
+    .prog-card-head{padding:28px;color:var(--white)}
+    .prog-card-head.g1{background:linear-gradient(135deg,#0d3320,#1a5c3a)}
+    .prog-card-head.g2{background:linear-gradient(135deg,#0d2040,#1a3a70)}
+    .prog-card-title{font-family:var(--font-head);font-weight:800;font-size:1.15rem;margin-bottom:4px}
+    .prog-card-sub{font-size:.8rem;opacity:.7}
+    .prog-card-body{padding:24px}
+    .prog-card-body ul{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
+    .prog-card-body li{font-size:.85rem;color:var(--gray-700);display:flex;gap:8px}
+    .prog-card-body li::before{content:'✓';color:var(--teal);font-weight:700;flex-shrink:0}
+    .week-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+    .day{padding:14px 6px;border-radius:var(--radius-sm);text-align:center;font-size:.78rem;font-weight:700}
+    .day.work{background:rgba(11,196,170,.1);border:1px solid rgba(11,196,170,.2);color:var(--teal)}
+    .day.study{background:rgba(230,57,70,.12);border:1px solid rgba(230,57,70,.25);color:var(--red)}
+    @media(max-width:768px){.prog-grid{grid-template-columns:1fr}.week-grid{grid-template-columns:repeat(4,1fr)}}
+  </style>
+</head>
+<body>
+<header id="main-header">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo">
+      <img src="../asset/logo/DLA-LOGO.png" alt="Logo DLA" class="nav-logo-img">
+      <div class="nav-logo-text">
+        <div class="nav-logo-name">ĐH Kinh tế Công nghiệp Long An</div>
+        <div class="nav-logo-sub">Vừa làm vừa học 2026</div>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="#danh-cho-ban">Dành cho bạn?</a>
+      <a href="#chuong-trinh">2 Chương trình</a>
+      <a href="#lich-hoc">Lịch học</a>
+      <a href="#loi-ich">Lợi ích</a>
+      <a href="#form">Đăng ký</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#form" class="btn btn-primary nav-cta"><i class="fa-solid fa-calendar-week"></i> Tư vấn lịch học</a>
+    <button class="hamburger" id="hamburger-btn"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobile-nav">
+  <a href="#danh-cho-ban">Dành cho bạn?</a>
+  <a href="#chuong-trinh">2 Chương trình VLVH</a>
+  <a href="#lich-hoc">Lịch học cuối tuần</a>
+  <a href="#form">Đăng ký tư vấn</a>
+  <a href="#faq">FAQ</a>
+  <a href="#form" class="btn btn-primary">Tư vấn lịch học ngay</a>
+</nav>
+
+<section id="hero">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+  </div>
+  <div class="container hero-content">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge"><i class="fa-solid fa-briefcase"></i> VLVH &amp; Liên thông 2026 — Tuyển liên tục</div>
+        <h1 class="hero-title">Vừa <span>đi làm</span> —<br>vừa có bằng <em>Đại học</em></h1>
+        <p class="hero-sub">Học <strong style="color:#fff">Thứ 7 &amp; Chủ nhật</strong> tại DLA — giữ nguyên công việc, giữ nguyên thu nhập, và thêm bằng đại học chính thức. Không cần chọn giữa "tiền" và "bằng" nữa.</p>
+        <div class="hero-cta-group">
+          <a href="#form" class="btn btn-primary btn-lg"><i class="fa-solid fa-calendar-week"></i> Đăng ký học cuối tuần</a>
+          <a href="#chuong-trinh" class="btn btn-outline-white btn-lg"><i class="fa-solid fa-list"></i> Xem 2 chương trình</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat-item"><div class="hero-stat-num">T7+CN</div><div class="hero-stat-label">Chỉ học cuối tuần</div></div>
+          <div class="hero-stat-item"><div class="hero-stat-num">0</div><div class="hero-stat-label">Buổi học trong tuần</div></div>
+          <div class="hero-stat-item"><div class="hero-stat-num">1.5</div><div class="hero-stat-label">Năm (liên thông CĐ→ĐH)</div></div>
+          <div class="hero-stat-item"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Bằng chính thức</div></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-title"><i class="fa-solid fa-calendar-check"></i> Lịch học VLVH tại DLA</div>
+        <div class="hero-contact-item"><div class="hero-contact-icon teal"><i class="fa-solid fa-calendar"></i></div><div><div class="hero-contact-label">Ngày học</div><div class="hero-contact-value">Thứ 7 + Chủ nhật</div></div></div>
+        <div class="hero-contact-item"><div class="hero-contact-icon gold"><i class="fa-solid fa-clock"></i></div><div><div class="hero-contact-label">Ca học</div><div class="hero-contact-value">Sáng 7h30 / Chiều 13h / Tối 17h30</div></div></div>
+        <div class="hero-contact-item"><div class="hero-contact-icon red"><i class="fa-solid fa-location-dot"></i></div><div><div class="hero-contact-label">Địa điểm</div><div class="hero-contact-value">TP.HCM (Q.7) &amp; Long An</div></div></div>
+        <div class="hero-contact-item"><div class="hero-contact-icon teal"><i class="fa-solid fa-phone"></i></div><div><div class="hero-contact-label">Hotline</div><div class="hero-contact-value">0917 241 544</div></div></div>
+        <a href="#form" class="btn btn-primary hero-card-cta"><i class="fa-solid fa-calendar-plus"></i> Đặt lịch tư vấn ngay</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Cuộn để xem</span><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+
+<div class="social-proof">
+  <div class="social-proof-inner">
+    <div class="social-proof-item"><i class="fa-solid fa-calendar-week"></i> Học T7 &amp; CN — Không ảnh hưởng công việc</div>
+    <div class="social-proof-item"><i class="fa-solid fa-money-bill"></i> Giữ nguyên thu nhập trong khi học</div>
+    <div class="social-proof-item"><i class="fa-solid fa-arrow-trend-up"></i> Liên thông CĐ→ĐH chỉ 1.5 năm</div>
+    <div class="social-proof-item"><i class="fa-solid fa-certificate"></i> Bằng tương đương chính quy</div>
+    <div class="social-proof-item"><i class="fa-solid fa-briefcase"></i> Nội dung gắn thực tế công việc</div>
+    <div class="social-proof-item"><i class="fa-solid fa-calendar-week"></i> Học T7 &amp; CN — Không ảnh hưởng công việc</div>
+    <div class="social-proof-item"><i class="fa-solid fa-money-bill"></i> Giữ nguyên thu nhập trong khi học</div>
+    <div class="social-proof-item"><i class="fa-solid fa-arrow-trend-up"></i> Liên thông CĐ→ĐH chỉ 1.5 năm</div>
+    <div class="social-proof-item"><i class="fa-solid fa-certificate"></i> Bằng tương đương chính quy</div>
+    <div class="social-proof-item"><i class="fa-solid fa-briefcase"></i> Nội dung gắn thực tế công việc</div>
+  </div>
+</div>
+
+<!-- DÀNH CHO BẠN -->
+<section id="danh-cho-ban" class="section-pad" style="background:var(--navy-mid)">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start" class="reveal">
+      <div>
+        <div class="section-label gold">Đúng cho bạn nếu...</div>
+        <h2 style="color:var(--white)">VLVH dành cho <span style="color:var(--gold)">người như bạn</span></h2>
+        <p style="color:rgba(255,255,255,.6);margin:12px 0 24px">Tick vào những điều bạn đang gặp:</p>
+        <div class="check-list">
+          <div class="check-item"><span style="color:var(--teal);font-size:1.1rem">✅</span><div><strong>Đang đi làm nhưng chưa có bằng đại học</strong><span>Cần bằng ĐH để thi công chức, thăng chức hoặc đổi việc lương cao hơn</span></div></div>
+          <div class="check-item"><span style="color:var(--teal);font-size:1.1rem">✅</span><div><strong>Có bằng CĐ muốn học lên ĐH nhanh (Liên thông)</strong><span>Không cần học lại 4 năm từ đầu — chỉ 1.5–2 năm bổ sung</span></div></div>
+          <div class="check-item"><span style="color:var(--teal);font-size:1.1rem">✅</span><div><strong>Không thể không đi làm để đến lớp ban ngày</strong><span>Thu nhập hàng tháng quan trọng — không thể bỏ việc đi học chính quy</span></div></div>
+          <div class="check-item"><span style="color:var(--teal);font-size:1.1rem">✅</span><div><strong>Muốn áp dụng ngay những gì học vào công việc</strong><span>Nội dung dạy gắn thực tiễn doanh nghiệp — học xong áp dụng luôn hôm sau</span></div></div>
+        </div>
+      </div>
+      <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-lg);padding:32px">
+        <h3 style="color:var(--white);margin-bottom:20px;font-size:1rem"><i class="fa-solid fa-circle-check" style="color:var(--teal)"></i> &nbsp;VLVH tại DLA cho phép bạn:</h3>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <i class="fa-solid fa-check" style="color:var(--teal);margin-top:3px;flex-shrink:0"></i>
+            <div><strong style="color:var(--white);font-size:.88rem">Đi làm từ T2–T6, học T7–CN</strong><div style="color:rgba(255,255,255,.5);font-size:.8rem">Thu nhập không bị ảnh hưởng, công việc tiếp tục bình thường</div></div>
+          </div>
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <i class="fa-solid fa-check" style="color:var(--teal);margin-top:3px;flex-shrink:0"></i>
+            <div><strong style="color:var(--white);font-size:.88rem">Liên thông từ CĐ chỉ 1.5–2 năm</strong><div style="color:rgba(255,255,255,.5);font-size:.8rem">Không mất 4 năm học lại từ đầu — tiết kiệm thời gian &amp; tiền bạc</div></div>
+          </div>
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <i class="fa-solid fa-check" style="color:var(--teal);margin-top:3px;flex-shrink:0"></i>
+            <div><strong style="color:var(--white);font-size:.88rem">Bằng ĐH chính thức sau khi tốt nghiệp</strong><div style="color:rgba(255,255,255,.5);font-size:.8rem">Bằng do Bộ GD&amp;ĐT công nhận — giá trị như bằng chính quy</div></div>
+          </div>
+        </div>
+        <a href="#form" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:24px"><i class="fa-solid fa-paper-plane"></i> Tư vấn lịch học ngay</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 CHƯƠNG TRÌNH -->
+<section id="chuong-trinh" class="section-pad" style="background:var(--off-white)">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px">
+      <div class="section-label">2 Chương trình</div>
+      <h2>Chọn chương trình <span class="highlight-red">phù hợp với bạn</span></h2>
+    </div>
+    <div class="prog-grid reveal">
+      <div class="prog-card">
+        <div class="prog-card-head g1">
+          <div style="font-size:2rem;margin-bottom:10px">🎓</div>
+          <div class="prog-card-title">Đại học VLVH</div>
+          <div class="prog-card-sub">Dành cho người tốt nghiệp THPT · 4 năm</div>
+        </div>
+        <div class="prog-card-body">
+          <ul>
+            <li>Điều kiện: Tốt nghiệp THPT (học bạ hoặc điểm thi THPT)</li>
+            <li>Thời gian: 4 năm (8 học kỳ)</li>
+            <li>Lịch học: Thứ 7 + Chủ nhật, ca sáng hoặc chiều</li>
+            <li>Ngành: Kế toán · QTKD · Tài chính NH · Luật KT · Ngôn ngữ Anh</li>
+            <li>Bằng tương đương đại học chính quy</li>
+            <li>Học phí chia theo kỳ, dễ chi trả</li>
+          </ul>
+          <a href="#form" class="btn btn-primary" style="width:100%;justify-content:center"><i class="fa-solid fa-calendar-plus"></i> Đăng ký ĐH VLVH</a>
+        </div>
+      </div>
+      <div class="prog-card">
+        <div class="prog-card-head g2">
+          <div style="font-size:2rem;margin-bottom:10px">⚡</div>
+          <div class="prog-card-title">Liên thông CĐ lên ĐH</div>
+          <div class="prog-card-sub">Dành cho người có bằng Cao đẳng · 1.5–2 năm</div>
+        </div>
+        <div class="prog-card-body">
+          <ul>
+            <li>Điều kiện: Tốt nghiệp CĐ cùng hoặc gần ngành</li>
+            <li>Thời gian: <strong>chỉ 1.5–2 năm</strong> (tiết kiệm 2–3 năm so với học lại)</li>
+            <li>Lịch học: Thứ 7 + Chủ nhật — không bỏ việc</li>
+            <li>Ngành: Kế toán · QTKD · Tài chính NH · Kỹ thuật Xây dựng</li>
+            <li>Công nhận tín chỉ từ bằng CĐ — chỉ học phần bổ sung</li>
+            <li>Bằng ĐH tương đương chính quy sau khi hoàn thành</li>
+          </ul>
+          <a href="#form" class="btn btn-primary" style="width:100%;justify-content:center"><i class="fa-solid fa-arrow-trend-up"></i> Đăng ký Liên thông</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LỊCH HỌC -->
+<section id="lich-hoc" class="section-pad" style="background:var(--navy-dark)">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:40px">
+      <div class="section-label gold">Lịch học cuối tuần</div>
+      <h2 style="color:var(--white)">5 ngày đi làm · 2 ngày học —<br><span style="color:var(--gold)">cuộc sống không đổi</span></h2>
+    </div>
+    <div class="week-grid reveal" style="margin-bottom:32px">
+      <div class="day work">T2<br><small>Đi làm</small></div>
+      <div class="day work">T3<br><small>Đi làm</small></div>
+      <div class="day work">T4<br><small>Đi làm</small></div>
+      <div class="day work">T5<br><small>Đi làm</small></div>
+      <div class="day work">T6<br><small>Đi làm</small></div>
+      <div class="day study">T7<br><small>📚 Học</small></div>
+      <div class="day study">CN<br><small>📚 Học</small></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px" class="reveal">
+      <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-md);padding:20px;text-align:center"><div style="font-size:1.4rem;margin-bottom:8px">☀️</div><strong style="color:var(--white);font-size:.88rem;display:block;margin-bottom:4px">Ca sáng</strong><span style="font-size:.78rem;color:rgba(255,255,255,.5)">7h30 – 11h30</span></div>
+      <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-md);padding:20px;text-align:center"><div style="font-size:1.4rem;margin-bottom:8px">🌤️</div><strong style="color:var(--white);font-size:.88rem;display:block;margin-bottom:4px">Ca chiều</strong><span style="font-size:.78rem;color:rgba(255,255,255,.5)">13h00 – 17h00</span></div>
+      <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-md);padding:20px;text-align:center"><div style="font-size:1.4rem;margin-bottom:8px">🌙</div><strong style="color:var(--white);font-size:.88rem;display:block;margin-bottom:4px">Ca tối</strong><span style="font-size:.78rem;color:rgba(255,255,255,.5)">17h30 – 21h30</span></div>
+    </div>
+    <p style="text-align:center;color:rgba(255,255,255,.4);font-size:.82rem;margin-top:20px">* Lịch học theo từng ngành, từng kỳ. Tư vấn viên cung cấp lịch chi tiết sau khi đăng ký.</p>
+  </div>
+</section>
+
+<!-- LỢI ÍCH -->
+<section id="loi-ich" class="section-pad" style="background:var(--off-white)">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px">
+      <div class="section-label">Lợi ích tài chính</div>
+      <h2>Học VLVH — <span class="highlight-red">đầu tư có lợi nhất</span></h2>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-card"><div class="why-card-icon teal"><i class="fa-solid fa-money-bill-trend-up"></i></div><h4>Giữ 100% thu nhập</h4><p>Đi làm bình thường từ T2–T6. Thu nhập không bị cắt. Học phí trả từ lương hiện tại — không cần vay nợ.</p></div>
+      <div class="why-card"><div class="why-card-icon red"><i class="fa-solid fa-clock"></i></div><h4>Liên thông chỉ 1.5 năm</h4><p>Người có bằng CĐ không cần học lại 4 năm — chỉ 1.5–2 năm bổ sung là có bằng ĐH chính thức.</p></div>
+      <div class="why-card"><div class="why-card-icon gold"><i class="fa-solid fa-arrow-trend-up"></i></div><h4>Thăng tiến nhanh hơn</h4><p>Bằng ĐH chính thức giúp bạn vượt qua rào cản bằng cấp để ứng tuyển vị trí quản lý, công chức, thu nhập cao.</p></div>
+      <div class="why-card"><div class="why-card-icon white"><i class="fa-solid fa-book-open"></i></div><h4>Học gắn thực chiến</h4><p>Giảng viên DLA đưa bài học gắn liền với tình huống thực tế doanh nghiệp — áp dụng ngay vào công việc.</p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;background:var(--navy-dark);border-radius:var(--radius-lg);padding:36px;margin-top:36px" class="reveal">
+      <div style="text-align:center"><div style="font-family:var(--font-head);font-size:2.4rem;font-weight:900;color:var(--white)">30<span style="color:var(--gold)">–50%</span></div><div style="font-size:.8rem;color:rgba(255,255,255,.5);margin-top:6px">Tăng lương sau khi có bằng ĐH</div></div>
+      <div style="text-align:center"><div style="font-family:var(--font-head);font-size:2.4rem;font-weight:900;color:var(--white)">1.5<span style="color:var(--gold)">năm</span></div><div style="font-size:.8rem;color:rgba(255,255,255,.5);margin-top:6px">Liên thông CĐ→ĐH tại DLA</div></div>
+      <div style="text-align:center"><div style="font-family:var(--font-head);font-size:2.4rem;font-weight:900;color:var(--white)">0</div><div style="font-size:.8rem;color:rgba(255,255,255,.5);margin-top:6px">Buổi học trong tuần</div></div>
+      <div style="text-align:center"><div style="font-family:var(--font-head);font-size:2.4rem;font-weight:900;color:var(--white)">200<span style="color:var(--gold)">+</span></div><div style="font-size:.8rem;color:rgba(255,255,255,.5);margin-top:6px">Doanh nghiệp đối tác tuyển dụng</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="form" class="section-pad" style="background:linear-gradient(135deg,var(--navy-dark),var(--navy-mid));position:relative;overflow:hidden">
+  <div class="hero-grid" style="position:absolute;inset:0;opacity:.4;pointer-events:none"></div>
+  <div class="container form-inner" style="position:relative;z-index:2">
+    <div class="form-left">
+      <div class="section-label">Đăng ký tư vấn</div>
+      <h2 style="color:var(--white)">Để lại số điện thoại —<br><span style="color:var(--gold)">nhận tư vấn lịch học ngay</span></h2>
+      <p>Tư vấn viên sẽ gọi lại để tư vấn lịch học, ngành phù hợp, và hỗ trợ hoàn thiện hồ sơ đăng ký VLVH / Liên thông.</p>
+      <div class="form-reasons">
+        <div class="form-reason"><div class="form-reason-icon"><i class="fa-solid fa-calendar"></i></div><div><strong>Nhận lịch học cụ thể</strong><span>Lịch học T7–CN chi tiết cho ngành bạn chọn</span></div></div>
+        <div class="form-reason"><div class="form-reason-icon"><i class="fa-solid fa-file"></i></div><div><strong>Hướng dẫn hồ sơ từng bước</strong><span>Tư vấn viên hỗ trợ chuẩn bị hồ sơ VLVH/Liên thông đầy đủ</span></div></div>
+        <div class="form-reason"><div class="form-reason-icon"><i class="fa-solid fa-piggy-bank"></i></div><div><strong>Thông tin học phí rõ ràng</strong><span>Bảng học phí chi tiết, đóng theo kỳ học, dễ chi trả</span></div></div>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>Đăng ký tư vấn VLVH / Liên thông 2026</h3>
+      <p>Tư vấn viên gọi lại trong giờ hành chính</p>
+      <form id="lead-form" novalidate>
+        <div class="form-grid">
+          <div class="form-group"><label for="f-name">Họ và tên *</label><input type="text" id="f-name" placeholder="Nguyễn Văn A" required></div>
+          <div class="form-group"><label for="f-phone">Số điện thoại *</label><input type="tel" id="f-phone" placeholder="0912 345 678" required></div>
+          <div class="form-group"><label for="f-email">Email</label><input type="email" id="f-email" placeholder="email@example.com"></div>
+          <div class="form-group"><label for="f-job">Công việc hiện tại</label><input type="text" id="f-job" placeholder="Ví dụ: Nhân viên kế toán"></div>
+          <div class="form-group full"><label for="f-level">Trình độ hiện tại *</label><select id="f-level" required><option value="">Chọn trình độ</option><option>Tốt nghiệp THPT (chưa có bằng ĐH)</option><option>Có bằng Cao đẳng — muốn liên thông ĐH</option><option>Đang học ĐH dở dang</option><option>Khác</option></select></div>
+          <div class="form-group full"><label for="f-program">Chương trình muốn học *</label><select id="f-program" required><option value="">Chọn chương trình</option><option>Đại học VLVH (4 năm)</option><option>Liên thông CĐ lên ĐH (1.5–2 năm)</option><option>Chưa xác định — cần tư vấn</option></select></div>
+          <div class="form-group"><label for="f-major">Ngành muốn học</label><select id="f-major"><option>Kế toán</option><option>Quản trị Kinh doanh</option><option>Tài chính – Ngân hàng</option><option>Luật Kinh tế</option><option>Ngôn ngữ Anh</option><option>Khác / cần tư vấn</option></select></div>
+          <div class="form-group"><label for="f-shift">Ca học ưa thích</label><select id="f-shift"><option>Sáng (7h30–11h30)</option><option>Chiều (13h–17h)</option><option>Tối (17h30–21h30)</option><option>Linh hoạt</option></select></div>
+          <div class="form-group full"><label for="f-note">Câu hỏi thêm</label><textarea id="f-note" placeholder="Ví dụ: Tôi có bằng CĐ kế toán, muốn liên thông lên ĐH. Trường công nhận những tín chỉ nào?"></textarea></div>
+        </div>
+        <div class="form-submit"><button type="submit" class="btn btn-primary btn-lg"><i class="fa-solid fa-calendar-plus"></i> Đăng ký tư vấn lịch học</button></div>
+        <p class="form-note"><i class="fa-solid fa-shield-halved"></i> Thông tin bảo mật. Tư vấn viên liên hệ trong giờ hành chính.</p>
+        <div class="form-alt-ctas">
+          <a href="https://zalo.me/0917241544" target="_blank" class="btn btn-zalo btn-sm"><i class="fa-solid fa-comment"></i> Chat Zalo</a>
+          <a href="tel:0917241544" class="btn btn-outline-red btn-sm"><i class="fa-solid fa-phone"></i> 0917 241 544</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section-pad" style="background:var(--off-white)">
+  <div class="container faq-inner">
+    <div class="faq-left">
+      <div class="section-label">FAQ</div>
+      <h2>Câu hỏi về VLVH &amp; Liên thông</h2>
+      <a href="tel:0917241544" class="btn btn-primary" style="margin-top:24px"><i class="fa-solid fa-phone"></i> 0917 241 544</a>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open"><div class="faq-question">Có cần xin nghỉ làm để đi học không?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">Hoàn toàn không. Lịch học VLVH tại DLA được bố trí <strong>100% vào Thứ 7 và Chủ nhật</strong> — không có buổi nào trong tuần. Bạn đi làm bình thường từ Thứ 2 đến Thứ 6, cuối tuần đến học.</div></div>
+      <div class="faq-item"><div class="faq-question">Bằng VLVH có khác bằng chính quy không?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">Bằng VLVH do DLA cấp <strong>được Bộ GD&amp;ĐT công nhận</strong> như bằng chính quy. Nhà tuyển dụng và cơ quan nhà nước công nhận như nhau. Chương trình tương đương, chỉ khác về hình thức tổ chức học.</div></div>
+      <div class="faq-item"><div class="faq-question">Liên thông có khác gì học lại từ đầu?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">Khác hoàn toàn. DLA <strong>công nhận các tín chỉ đã học tại CĐ</strong>, bạn chỉ học các học phần chưa có. Thời gian chỉ 1.5–2 năm thay vì 4 năm, tiết kiệm 50–60% thời gian và chi phí.</div></div>
+      <div class="faq-item"><div class="faq-question">Học phí có thể đóng theo kỳ không?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">DLA cho phép đóng học phí theo <strong>học kỳ (6 tháng/lần)</strong>, không yêu cầu đóng cả năm một lần. Người đi làm hoàn toàn có thể chi trả từ lương hàng tháng mà không ảnh hưởng nhiều.</div></div>
+      <div class="faq-item"><div class="faq-question">Học VLVH ở đâu? Có gần TP.HCM không?<i class="fa-solid fa-plus"></i></div><div class="faq-answer">DLA có <strong>văn phòng tại Q.7, TP.HCM</strong> (13 đường số 8, Tân Thuận) rất thuận tiện giao thông. Ngoài ra còn cơ sở chính tại Long An và Tây Ninh phục vụ khu vực miền Tây và Đông Nam Bộ.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px"><img src="../asset/logo/DLA-LOGO.png" alt="Logo DLA" style="height:44px;width:auto"><div><div class="footer-brand-name">ĐH Kinh tế Công nghiệp Long An</div><div class="footer-brand-sub">VLVH &amp; Liên thông 2026 · Mã DLA</div></div></div>
+        <p class="footer-brand-desc" style="margin-top:16px">Đại học VLVH và Liên thông CĐ→ĐH tại DLA — học cuối tuần, giữ thu nhập, bằng chính thức Bộ GD&amp;ĐT.</p>
+        <div class="footer-contact">
+          <a href="tel:0917241544"><i class="fa-solid fa-phone"></i> 0917 241 544</a>
+          <a href="mailto:tuyensinh@daihoclongan.edu.vn"><i class="fa-solid fa-envelope"></i> tuyensinh@daihoclongan.edu.vn</a>
+          <a href="#"><i class="fa-solid fa-building"></i> 13 đường số 8, Tân Thuận, TP. HCM</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Chương trình VLVH</h5><ul><li><a href="#chuong-trinh">Đại học VLVH (4 năm)</a></li><li><a href="#chuong-trinh">Liên thông CĐ→ĐH (1.5 năm)</a></li></ul></div>
+      <div class="footer-col"><h5>Hệ đào tạo khác</h5><ul><li><a href="../dai-hoc-chinh-quy/">Đại học Chính quy</a></li><li><a href="../sau-dai-hoc/">Sau ĐH / Thạc sĩ</a></li><li><a href="../dao-tao-tu-xa/">Đào tạo Từ xa</a></li><li><a href="../van-bang-2/">Văn bằng 2</a></li></ul></div>
+      <div class="footer-col"><h5>Liên kết</h5><ul><li><a href="https://daihoclongan.edu.vn" target="_blank">Website chính thức</a></li><li><a href="https://tuyensinh.daihoclongan.edu.vn" target="_blank">Cổng tuyển sinh</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Trường ĐH Kinh tế Công nghiệp Long An — Mã DLA</span><a href="https://tuyensinh.daihoclongan.edu.vn">tuyensinh.daihoclongan.edu.vn</a></div>
+  </div>
+</footer>
+<div id="float-cta">
+  <a href="https://zalo.me/0917241544" class="float-btn float-btn-zalo" target="_blank"><i class="fa-solid fa-comment-dots"></i> Chat Zalo</a>
+  <a href="#form" class="float-btn float-btn-main"><i class="fa-solid fa-calendar-week"></i> Đăng ký học cuối tuần</a>
+</div>
+<nav id="side-nav">
+  <div class="side-dot-wrap" data-section="hero"><div class="side-dot-label">Hero</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="danh-cho-ban"><div class="side-dot-label">Dành cho bạn</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="chuong-trinh"><div class="side-dot-label">2 Chương trình</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="lich-hoc"><div class="side-dot-label">Lịch học</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="loi-ich"><div class="side-dot-label">Lợi ích</div><div class="side-dot"></div></div>
+  <div class="side-dot-wrap" data-section="form"><div class="side-dot-label">Đăng ký</div><div class="side-dot"></div></div>
+</nav>
+<script src="../js/main.js"></script>
+</body>
+</html>
